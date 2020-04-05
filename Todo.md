@@ -3,6 +3,7 @@
 Note: For windows based we can install Cygwin to get Linux based environment
       https://cygwin.com/install.html
 2. Setup Git
+ https://www.atlassian.com/git/tutorials/setting-up-a-repository/git-clone
  https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf
   1. Setup GitHub on your pc/mac
   2. Clone repository
