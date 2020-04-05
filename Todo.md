@@ -1,5 +1,5 @@
 1. * Download Visualstudio code.
- https://code.visualstudio.com/download1. 
+  https://code.visualstudio.com/download
 2. Setup Git
  https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf
   1. Setup GitHub on your pc/mac
