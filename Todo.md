@@ -1,5 +1,7 @@
 1. * Download Visualstudio code.
   https://code.visualstudio.com/download
+Note: For windows based we can install Cygwin to get Linux based environment
+      https://cygwin.com/install.html
 2. Setup Git
  https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf
   1. Setup GitHub on your pc/mac
