@@ -10,3 +10,5 @@ Note: For windows based we can install Cygwin to get Linux based environment
   1. Setup GitHub on your pc/mac
   2. Clone repository
   3. Create a branch from repository eg. git branch <samuel>
+  4. Make your necessary changes and commit code on your branch and create pull request.
+
